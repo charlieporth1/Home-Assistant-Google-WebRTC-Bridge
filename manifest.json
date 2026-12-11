@@ -1,0 +1,11 @@
+{
+  "domain": "google_webrtc_bridge",
+  "name": "Google Home WebRTC bridge (go2rtc)",
+  "codeowners": [],
+  "dependencies": ["http", "camera"],
+  "after_dependencies": ["google_assistant", "go2rtc"],
+  "documentation": "https://developers.home.google.com/cloud-to-cloud/traits/camerastream",
+  "iot_class": "local_push",
+  "requirements": [],
+  "version": "1.0.0"
+}
